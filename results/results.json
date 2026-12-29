@@ -1,0 +1,14 @@
+{
+  "alpha_best_drift": 0.2,
+  "root_rmse_best_drift": 0.0437,
+  "root_theory_best_drift": 0.044,
+  "max_rel_gap_sim_vs_theory": 0.196,
+  "root_rmse_alpha_min_drift": 0.5164,
+  "root_rmse_alpha_1_drift": 0.1016,
+  "min_leaf_best_drift": 0.854,
+  "min_leaf_alpha_min_drift": 0.119,
+  "min_leaf_no_anchor_drift": 0.082,
+  "min_leaf_no_anchor_fixed": 0.036,
+  "steps": 6000,
+  "batch": 64
+}
